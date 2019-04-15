@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 
-## [Unreleased - !!! branch master !!!]
+## [master-UNRELEASED]
 
 ### Added
 - Support for NPM (new /reports/lookup/npm endpoint)
@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4266] Fix sometimes not finding best match version when alternate suffix is used
 
 
-## [Unreleased  - !!! branch version-1.4.x !!!]
+## [1.5.x-UNRELEASED]
 
 ### Added
 
