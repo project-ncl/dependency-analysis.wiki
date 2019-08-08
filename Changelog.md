@@ -17,9 +17,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4266] Fix sometimes not finding best match version when alternate suffix is used
 
 
-## [1.5.x-UNRELEASED]
+## [1.7.x-UNRELEASED]
 
-### Added
+### Fixed
+ - [NCL-5035] Fix wrong detecting of blacklisted non-osgi versions
 
 ## [1.5.0]
  - version changed
