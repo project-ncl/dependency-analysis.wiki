@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4266] Fix sometimes not finding best match version when alternate suffix is used
 
 
-## [1.8.x-UNRELEASED]
+## [1.8.0]
 
 ### Changed
  - [NCL-5391] understand dot and comma characters in nonOSGi qualifiers
