@@ -15,10 +15,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Migration to EAP 7.2.3.GA
 
 ### Fixed
-- [NCL-4266] Fix sometimes not finding best match version when alternate suffix is used
 
 
 ## [1.8.0]
+### Added
+ - CLI: Lookup of temporary artifacts
 
 ### Changed
  - [NCL-5391] understand dot and comma characters in nonOSGi qualifiers
