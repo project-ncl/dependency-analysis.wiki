@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Migration to EAP 7.2.3.GA
 
 ### Fixed
-
+- [NCL-5774] Allow lookup of nonstandart group IDs starting with numbers (e.g. `org.123abc`)
 
 ## [1.8.0]
 ### Added
