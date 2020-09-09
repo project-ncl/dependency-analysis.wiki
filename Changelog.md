@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [2.0.1] - unreleased
 ### Added
+ - [NCL-5946] Add NPM version find&filter endpoint
 
 ### Changed
 
