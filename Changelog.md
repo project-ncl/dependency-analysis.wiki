@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
  - [NCLSUP-132] Allow dash instead of dot as separator before MICRO in version parser
+ - [NCL-6164] Extend lookup report interface with brewPullActive and temporaryBuild flags to replace the repositoryGroup param and allow reading artifact versions from PNC
 
 ### Fixed
 
